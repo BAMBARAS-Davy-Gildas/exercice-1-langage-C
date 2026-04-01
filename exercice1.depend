@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1775052351 source:c:\users\magnificat davila\desktop\exercice1\main.c
+	<stdio.h>
+	<stdlib.h>
+
